@@ -1,0 +1,9 @@
+.DS_Store
+**/.DS_Store
+
+# Local packaged artifacts
+dist/*.zip
+
+# macOS / editor noise
+*.swp
+*.swo

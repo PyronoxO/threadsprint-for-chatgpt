@@ -1,0 +1,19 @@
+.ts-placeholder {
+  border: 1px dashed rgba(120, 120, 120, 0.25);
+  border-radius: 8px;
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(120, 120, 120, 0.08),
+    rgba(120, 120, 120, 0.08) 8px,
+    rgba(120, 120, 120, 0.12) 8px,
+    rgba(120, 120, 120, 0.12) 16px
+  );
+}
+
+.ts-placeholder::after {
+  content: "ThreadSprint trimmed message";
+  display: block;
+  font-size: 11px;
+  color: rgba(120, 120, 120, 0.8);
+  padding: 6px 8px;
+}
